@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="prectice project new/prectice project new.csproj" />
+  <Project Path="precticeprojectNew.Application/precticeprojectNew.Application.csproj" />
+  <Project Path="precticeprojectNew.Domain/precticeprojectNew.Domain.csproj" />
+  <Project Path="precticeprojectNew.Infrastructure/precticeprojectNew.Infrastructure.csproj" />
+</Solution>

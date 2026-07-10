@@ -1,0 +1,6 @@
+@prectice_project_new_HostAddress = http://localhost:5103
+
+GET {{prectice_project_new_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
